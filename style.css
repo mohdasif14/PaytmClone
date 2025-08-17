@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+.bi{
+    background-image: url('PaytmAsseests/asset\ 32.avif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+:root {
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+}
